@@ -44,9 +44,9 @@ flowchart TD
 ```mermaid
 
 flowchart LR
-    A((Mulai)) --> B[/ nilai jari jari yang akan dihitung/]
-    B --> C["Luas = π * r * r<br/>Keliling = 2 * π * r"]
-    C --> D[/Tampilkan Luas dan Keliling/]
+    A((Mulai)) --> B[/ r/]
+    B --> C["L = π * r * r<br/>K = 2 * π * r"]
+    C --> D[/L, K/]
     D --> E(((Selesai)))
 
 
