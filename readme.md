@@ -52,8 +52,9 @@ flowchart LR
 
 ```
 
-### PSEUCODE ###
+### PSEUDOCODE ###
 
+``` pseudocode
 DECLARE  angka : INTEGER
     INPUT angka
     IF (angka % 2 == 0) THEN
@@ -61,3 +62,5 @@ DECLARE  angka : INTEGER
     ELSE
         PRINT "ganjil"
     ENDIF
+
+```
