@@ -13,7 +13,7 @@
 ## Membuat Algoritma menentukan bilangan ganjil genap ##
 
 1. Mulai.
-2. Input sebuah bilangan bulat 
+2. Masukan angka
 3. jika bilangan bulat itu bisa dibagi dua maka bilangan tersebut adalah bilangan genap
 4. jika bilangan bulat tersebut jika dibagi terdapat sisa maka bilangan bulat tersebut adalah ganjil
 5. selesai
@@ -25,3 +25,18 @@
 3. Pilih nilai pendekatan , jika jari jari atau diameter kelipatan 7 ,  bukan kelipatan 7.
 4. hitung pangkat dan kalikan
 5. selesai
+
+
+### Flowchart ###
+
+``` mermaid
+
+flowchart TD
+    A((Mulai)) --> B[/Masukkan Angka/]
+    B --> C{Genap atau Ganjil?}
+    C -->|Habis dibagi 2| D[Tampilkan Genap]
+    C -->|Sisa 1| E[Tampilkan Ganjil]
+    D --> F(((Selesai)))
+    E --> F
+
+```
