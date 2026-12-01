@@ -32,10 +32,10 @@
 ``` mermaid
 
 flowchart TD
-    A((Mulai)) --> B[/Masukkan Angka/]
-    B --> C{Genap atau Ganjil?}
-    C -->|Habis dibagi 2| D[Tampilkan Genap]
-    C -->|Sisa 1| E[Tampilkan Ganjil]
+    A((Mulai)) --> B[/ Angka/]
+    B --> C{Habis dibagi}
+    C -->|ya| D[/Tampilkan Genap/]
+    C -->|Tidak | E[/Tampilkan Ganjil/]
     D --> F(((Selesai)))
     E --> F
 
