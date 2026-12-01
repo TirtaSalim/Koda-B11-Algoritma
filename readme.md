@@ -22,7 +22,7 @@
 
 1. Mulai
 2. masukan nilai jari jari lingkaran,  yang akan dihitung .
-3. Memproses nilai jari jari lingkaran menggunakan konstanta.
+3. Memproses nilai jari jari lingkaran menggunakan konstanta dengan dua rumus utama yaitu Luas dan Lingkaran
 4. Jika nilai luas dan keliling sudah dihitung , maka tampilkan.
 5. selesai
 
@@ -51,3 +51,6 @@ flowchart LR
 
 
 ```
+
+
+
