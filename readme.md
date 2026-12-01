@@ -33,9 +33,9 @@
 
 flowchart TD
     A((Mulai)) --> B[/ Angka/]
-    B --> C{Habis dibagi}
-    C -->|ya| D[/Tampilkan Genap/]
-    C -->|Tidak | E[/Tampilkan Ganjil/]
+    B --> C{angka%2 == 0 ?}
+    C -->|ya| D[/ Genap/]
+    C -->|Tidak | E[/ Ganjil/]
     D --> F(((Selesai)))
     E --> F
 
