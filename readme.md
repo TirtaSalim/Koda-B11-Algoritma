@@ -52,5 +52,12 @@ flowchart LR
 
 ```
 
+### PSEUCODE ###
 
-
+DECLARE  angka : INTEGER
+    INPUT angka
+    IF (angka % 2 == 0) THEN
+        PRINT "genap"
+    ELSE
+        PRINT "ganjil"
+    ENDIF
