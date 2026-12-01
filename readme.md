@@ -13,9 +13,7 @@
 ## Membuat Algoritma menentukan bilangan ganjil genap ##
 
 1. Mulai.
-2. Input sebuah bilangan bulat (misalnya bil).
-3. Hitung sisa hasil bagi bil dengan 2 (sisa = bil mod 2).
-4. Cek kondisi:
-	Jika sisa == 0, tampilkan "Genap".
-	Jika sisa != 0, tampilkan "Ganjil".
-5. Selesai.
+2. Input sebuah bilangan bulat 
+3. jika bilangan bulat itu bisa dibagi dua maka bilangan tersebut adalah bilangan genap
+4. jika bilangan bulat tersebut jika dibagi terdapat sisa maka bilangan bulat tersebut adalah ganjil
+5. selesai
