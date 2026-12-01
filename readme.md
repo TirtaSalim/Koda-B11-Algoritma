@@ -14,8 +14,9 @@
 
 1. Mulai.
 2. Masukan angka
-3. jika bilangan bulat itu bisa dibagi dua maka bilangan tersebut adalah bilangan genap
-4. jika bilangan bulat tersebut jika dibagi terdapat sisa maka bilangan bulat tersebut adalah ganjil
+3.  menghitung sisa hasil bagi angka dengan 2 menggunakan operator modulus, lalu memeriksa apakah hasilnya sama dengan 0.
+4. Jika sisa hasil bagi adalah 0, bilangan dikategorikan sebagai bilangan genap dan hasilnya ditampilkan.
+5. Jika sisa hasil bagi bukan 0 , bilangan dikategorikan sebagai bilangan ganjil dan hasilnya ditampilkan .
 5. selesai
 
 ## Algoritma menghitung luas dan lingkaran ##
