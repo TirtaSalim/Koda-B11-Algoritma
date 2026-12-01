@@ -22,9 +22,12 @@
 
 1. Mulai
 2. masukan nilai jari jari lingkaran,  yang akan dihitung .
-3. Memproses nilai jari jari lingkaran menggunakan konstanta dengan dua rumus utama yaitu Luas dan Lingkaran
-4. Jika nilai luas dan keliling sudah dihitung , maka tampilkan.
-5. selesai
+3. Jika nilai jari jari lingkaran di modulus 7 sama dengan 0 maka nilai PI 22/7 
+4. Jika tidak , maka nilai PI 3.14
+5. menhitung luas lingkaran dengan rumus kuadrat jari jaring lingkarang dikalikan dengan PI
+6. Menghitung keliling lingkaran dengan rumus 2 dikali PI dikali jari jari lingkaran .
+7. menampilkan luas dan keliling lingkaran.
+8. selesai
 
 
 ### Flowchart ###
@@ -43,11 +46,16 @@ flowchart TD
 
 ```mermaid
 
-flowchart LR
+flowchart TD
     A((Mulai)) --> B[/ r/]
-    B --> C["L = π * r * r<br/>K = 2 * π * r"]
-    C --> D[/L, K/]
-    D --> E(((Selesai)))
+    B --> C{r % 7 == 0?}
+    C -->|ya| D[ PI 22/7]
+    C -->|Tidak | E[ PI 3.14]
+    D -->F["L = π * r * r"]
+    E --> F
+    F --> G["K = 2 * π * r"]
+    G --> H[/L, K/]
+    H --> I(((Selesai)))
 
 
 ```
