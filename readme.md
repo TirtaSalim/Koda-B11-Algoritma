@@ -76,12 +76,20 @@ DECLARE  angka : INTEGER
 ```pseudocode
 
 DECLARE r : INTEGER 
-
-CONST phi = 3.14
+DECLARE phi : REAL
+DECLARE L : REAL
+DECLARE K : REAL
+ 
 INPUT r
 
-luas = phi * r * r
-keliling = 2 * phi * r
-
-IF (luas != NULL && keliling != NULL) THEN PRINT luas,keliling
+IF (r MOD 7 = 0) THEN 
+    phi <- 22/7
+ELSE 
+    phi <- 3.14
 ENDIF
+
+L = phi * r * r
+K = 2 * phi * r
+
+OUTPUT L , K
+
