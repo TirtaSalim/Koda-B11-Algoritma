@@ -43,7 +43,7 @@ flowchart TD
 
 ```mermaid
 
-flowchart RL
+flowchart LR
     A([Mulai]) --> B[/Input jari-jari r/]
     B --> C["Luas = π * r * r<br/>Keliling = 2 * π * r"]
     C --> D[/Tampilkan Luas dan Keliling/]
