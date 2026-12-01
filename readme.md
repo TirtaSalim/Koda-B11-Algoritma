@@ -21,9 +21,9 @@
 ## Algoritma menghitung luas dan lingkaran ##
 
 1. Mulai
-2. tentukan nilai jari jari atau diameter , jika sudah diketahui bagi dua untuk mendapatkan jari jari
-3. Pilih nilai pendekatan , jika jari jari atau diameter kelipatan 7 ,  bukan kelipatan 7.
-4. hitung pangkat dan kalikan
+2. masukan nilai jari jari lingkaran,  yang akan dihitung .
+3. Memproses nilai jari jari lingkaran menggunakan konstanta.
+4. Jika nilai luas dan keliling sudah dihitung , maka tampilkan.
 5. selesai
 
 
@@ -38,5 +38,16 @@ flowchart TD
     C -->|Tidak | E[/ Ganjil/]
     D --> F(((Selesai)))
     E --> F
+
+```
+
+```mermaid
+
+flowchart RL
+    A([Mulai]) --> B[/Input jari-jari r/]
+    B --> C["Luas = π * r * r<br/>Keliling = 2 * π * r"]
+    C --> D[/Tampilkan Luas dan Keliling/]
+    D --> E([Selesai])
+
 
 ```
