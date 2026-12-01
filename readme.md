@@ -64,3 +64,16 @@ DECLARE  angka : INTEGER
     ENDIF
 
 ```
+
+```pseudocode
+
+DECLARE r : INTEGER 
+
+CONST phi = 3.14
+INPUT r
+
+luas = phi * r * r
+keliling = 2 * phi * r
+
+IF (luas != NULL && keliling != NULL) THEN PRINT luas,keliling
+ENDIF
