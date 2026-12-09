@@ -65,7 +65,7 @@ flowchart TD
 ``` pseudocode
 DECLARE  angka : INTEGER
     INPUT angka
-    IF (angka % 2 == 0) THEN
+    IF (angka MOD 2 == 0) THEN
         PRINT "genap"
     ELSE
         PRINT "ganjil"
