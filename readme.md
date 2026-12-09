@@ -14,7 +14,7 @@
 
 1. Mulai.
 2. Masukan angka
-3. Jika sisa hasil bagi angka dengan 2 adalah 0,  maka tampilkan genap
+3. Jika sisa hasil modulus angka dengan 2 adalah 0,  maka tampilkan genap
 5. Jika tidak  , maka tampilkan ganjil
 5. selesai
 
